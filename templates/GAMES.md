@@ -13,7 +13,7 @@ Here goes the list of official libfpv integrations, "official" means they're sup
 | Portal 2 | [libfpv.com](https://libfpv.com/games/portal2), [GitHub](https://github.com/hammerill/portal-2-fpv/releases/latest) | [GitHub](https://github.com/hammerill/portal-2-fpv) | [Reddit](https://www.reddit.com/r/fpv/s/nxa62Yk6pv) |
 | Red Dead Redemption 2 | [libfpv.com](https://libfpv.com/games/rdr2), [Nexus Mods](https://www.nexusmods.com/reddeadredemption2/mods/11763) | Gitea | [Reddit](https://www.reddit.com/r/fpv/s/a79Mejyrxh) |
 | BeamNG.drive | [libfpv.com](https://libfpv.com/games/beamng) | Gitea | [Reddit](https://www.reddit.com/r/fpv/s/UK4ZVeo8uV), [YouTube](https://youtu.be/S2A94sSzhZg) |
-| GTA VI (soon) | - | [GitHub](https://github.com/libfpv/gtavi-fpv) | - |
+| GTA VI (official PC port, future) | - | [GitHub](https://github.com/libfpv/gtavi-fpv) | - |
 
 ## Community Integrations
 
