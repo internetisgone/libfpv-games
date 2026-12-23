@@ -36,7 +36,7 @@ def validate(mods):
         if not isinstance(mod.get("game"), str) or not mod["game"].strip():
             fail(f"{where}: 'game' must be a non-empty string")
         for field in LINK_FIELDS:
-            items = mod.get(field)
+            items = mod.setdefault(field, [])  # an absent field is an empty one
             if not isinstance(items, list):
                 fail(f"{where}: '{field}' must be an array")
             for item in items:
